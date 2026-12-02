@@ -15,8 +15,8 @@
 </defs>
 
 <rect x="26" y="60" width="468" height="10" fill="#30363D" rx="5"/>
-<rect x="26.00" y="60" width="314.08" height="10" fill="#4F5D95" clip-path="url(#barClip)"/>
-<rect x="340.08" y="60" width="65.27" height="10" fill="#f1e05a" clip-path="url(#barClip)"/>
+<rect x="26.00" y="60" width="314.07" height="10" fill="#4F5D95" clip-path="url(#barClip)"/>
+<rect x="340.07" y="60" width="65.28" height="10" fill="#f1e05a" clip-path="url(#barClip)"/>
 <rect x="405.36" y="60" width="39.96" height="10" fill="#563d7c" clip-path="url(#barClip)"/>
 <rect x="445.32" y="60" width="37.25" height="10" fill="#3178c6" clip-path="url(#barClip)"/>
 <rect x="482.57" y="60" width="3.73" height="10" fill="#e34c26" clip-path="url(#barClip)"/>
