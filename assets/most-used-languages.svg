@@ -15,13 +15,13 @@
 </defs>
 
 <rect x="26" y="60" width="468" height="10" fill="#30363D" rx="5"/>
-<rect x="26.00" y="60" width="313.35" height="10" fill="#4F5D95" clip-path="url(#barClip)"/>
-<rect x="339.35" y="60" width="65.08" height="10" fill="#f1e05a" clip-path="url(#barClip)"/>
-<rect x="404.43" y="60" width="39.86" height="10" fill="#563d7c" clip-path="url(#barClip)"/>
-<rect x="444.29" y="60" width="38.33" height="10" fill="#3178c6" clip-path="url(#barClip)"/>
-<rect x="482.62" y="60" width="3.72" height="10" fill="#e34c26" clip-path="url(#barClip)"/>
+<rect x="26.00" y="60" width="313.22" height="10" fill="#4F5D95" clip-path="url(#barClip)"/>
+<rect x="339.22" y="60" width="65.06" height="10" fill="#f1e05a" clip-path="url(#barClip)"/>
+<rect x="404.28" y="60" width="39.83" height="10" fill="#563d7c" clip-path="url(#barClip)"/>
+<rect x="444.10" y="60" width="38.52" height="10" fill="#3178c6" clip-path="url(#barClip)"/>
+<rect x="482.63" y="60" width="3.72" height="10" fill="#e34c26" clip-path="url(#barClip)"/>
 <rect x="486.34" y="60" width="2.80" height="10" fill="#555555" clip-path="url(#barClip)"/>
-<rect x="489.14" y="60" width="1.75" height="10" fill="#c6538c" clip-path="url(#barClip)"/>
+<rect x="489.14" y="60" width="1.74" height="10" fill="#c6538c" clip-path="url(#barClip)"/>
 <rect x="490.89" y="60" width="1.11" height="10" fill="#3572A5" clip-path="url(#barClip)"/>
 <rect x="491.99" y="60" width="1.05" height="10" fill="hsl(47, 65%, 55%)" clip-path="url(#barClip)"/>
 <rect x="493.04" y="60" width="0.96" height="10" fill="#89e051" clip-path="url(#barClip)"/>
@@ -32,7 +32,7 @@
 <circle cx="32" cy="162" r="5" fill="#563d7c"/>
 <text x="46" y="167" fill="#D8E1EB" font-family="Segoe UI, Arial, sans-serif" font-size="14">CSS 8.5%</text>
 <circle cx="32" cy="192" r="5" fill="#3178c6"/>
-<text x="46" y="197" fill="#D8E1EB" font-family="Segoe UI, Arial, sans-serif" font-size="14">TypeScript 8.1%</text>
+<text x="46" y="197" fill="#D8E1EB" font-family="Segoe UI, Arial, sans-serif" font-size="14">TypeScript 8.2%</text>
 <circle cx="32" cy="222" r="5" fill="#e34c26"/>
 <text x="46" y="227" fill="#D8E1EB" font-family="Segoe UI, Arial, sans-serif" font-size="14">HTML 0.8%</text>
 <circle cx="275" cy="102" r="5" fill="#555555"/>
