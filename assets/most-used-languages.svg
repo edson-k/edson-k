@@ -15,14 +15,14 @@
 </defs>
 
 <rect x="26" y="60" width="468" height="10" fill="#30363D" rx="5"/>
-<rect x="26.00" y="60" width="313.08" height="10" fill="#4F5D95" clip-path="url(#barClip)"/>
-<rect x="339.08" y="60" width="65.03" height="10" fill="#f1e05a" clip-path="url(#barClip)"/>
-<rect x="404.11" y="60" width="39.80" height="10" fill="#563d7c" clip-path="url(#barClip)"/>
-<rect x="443.92" y="60" width="38.72" height="10" fill="#3178c6" clip-path="url(#barClip)"/>
-<rect x="482.63" y="60" width="3.71" height="10" fill="#e34c26" clip-path="url(#barClip)"/>
+<rect x="26.00" y="60" width="313.06" height="10" fill="#4F5D95" clip-path="url(#barClip)"/>
+<rect x="339.06" y="60" width="65.03" height="10" fill="#f1e05a" clip-path="url(#barClip)"/>
+<rect x="404.09" y="60" width="39.80" height="10" fill="#563d7c" clip-path="url(#barClip)"/>
+<rect x="443.89" y="60" width="38.75" height="10" fill="#3178c6" clip-path="url(#barClip)"/>
+<rect x="482.64" y="60" width="3.71" height="10" fill="#e34c26" clip-path="url(#barClip)"/>
 <rect x="486.35" y="60" width="2.80" height="10" fill="#555555" clip-path="url(#barClip)"/>
 <rect x="489.15" y="60" width="1.74" height="10" fill="#c6538c" clip-path="url(#barClip)"/>
-<rect x="490.89" y="60" width="1.11" height="10" fill="#3572A5" clip-path="url(#barClip)"/>
+<rect x="490.89" y="60" width="1.10" height="10" fill="#3572A5" clip-path="url(#barClip)"/>
 <rect x="491.99" y="60" width="1.05" height="10" fill="hsl(47, 65%, 55%)" clip-path="url(#barClip)"/>
 <rect x="493.04" y="60" width="0.96" height="10" fill="#89e051" clip-path="url(#barClip)"/>
 <circle cx="32" cy="102" r="5" fill="#4F5D95"/>
